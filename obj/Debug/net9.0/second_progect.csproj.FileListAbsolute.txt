@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\папка\second_progect\bin\Debug\net9.0\second_progect.exe
+C:\Users\User\Desktop\папка\second_progect\bin\Debug\net9.0\second_progect.deps.json
+C:\Users\User\Desktop\папка\second_progect\bin\Debug\net9.0\second_progect.runtimeconfig.json
+C:\Users\User\Desktop\папка\second_progect\bin\Debug\net9.0\second_progect.dll
+C:\Users\User\Desktop\папка\second_progect\bin\Debug\net9.0\second_progect.pdb
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.AssemblyInfo.cs
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.dll
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\refint\second_progect.dll
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.pdb
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\second_progect.genruntimeconfig.cache
+C:\Users\User\Desktop\папка\second_progect\obj\Debug\net9.0\ref\second_progect.dll
